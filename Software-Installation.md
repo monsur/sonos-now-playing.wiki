@@ -18,10 +18,11 @@ Install node and npm. The instructions below are from from http://raspberryalpha
     echo 'PATH=$PATH:/opt/node/bin' > /etc/profile.d/node.sh
     ^D
 
-Install grunt
+Install global prereqs
 
     npm install -g grunt
     npm install -g grunt-cli
+    npm install -g nodemon
 
 Install sonos-now-playing
 
