@@ -1,3 +1,3 @@
 Welcome to the sonos-now-playing wiki!
 
-  * SoftwareInstallation
+  * [Software Installation]
