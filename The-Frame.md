@@ -1,0 +1,1 @@
+I was originally going to 3D print a frame for the display. The user [PocketBrain](http://www.thingiverse.com/PocketBrain/about) created a [few](http://www.thingiverse.com/thing:470484) [designs](http://www.thingiverse.com/thing:571515) for a 5" display, and I figured I could do the same for the 10" display. 
