@@ -3,3 +3,5 @@ I was originally going to 3D print a frame for the display. The user [PocketBrai
 Then my wife had the brilliant idea of building a frame out of Legos. This was perfect! Legos offer the flexibility to tinker, and they are much faster to work with. Plus my 4-year-old is obsessed with Legos right now.
 
 I started by using his Legos to prototype. That lead to [this spreadsheet](https://docs.google.com/spreadsheets/d/1Gdoh__BwaqQ3w91F7nc05f6-t5iiAdhMINnPgS-Oa1I/edit?usp=sharing), which helped visualize how long the sides are and where the tabs fit.
+
+The rest of the frame came together thanks to two things: 1) Lego offers an amazing [Digital Designer tool](http://ldd.lego.com/en-us/download) that lets you design with Legos right from your computer, and 2) the Lego store has a [Pick a Brick](http://shop.lego.com/en-US/Pick-A-Brick-ByTheme) section that lets you buy individual bricks
