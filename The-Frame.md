@@ -10,5 +10,26 @@ Using the spreadsheet from above as a guide, I was able to design the frame in L
 
 ![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/SonosFrame-LegoDesigner.png)
 
-The display is 31 studs long and 21 studs high. The base of the frame consists of 2-by-whatever (2x16, 2x10, 2x3) plates. Large 6x8 rectangular pieces give support to the back. Finally, smooth 1x2, 2x2 and 2x4 plates line the edge to give it a finished look. Not all bricks in Digital Designer are available to purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. Here's the final parts list:
+The display is 31 studs long and 21 studs high. The base of the frame consists of 2-by-whatever (2x16, 2x10, 2x3) plates. Larger 6x8 rectangular pieces give support to the back. Finally, smooth 1x2, 2x2 and 2x4 plates line the edge to give it a finished look. Not all bricks in Digital Designer are available to purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. Here's the final parts list:
 
+| Qty | Part           | Lego Item # |
+|-----|----------------|-------------|
+| 6   | Plate 1X2      | 3023        |
+| 6   | Plate 1X3      | 3623        |
+| 4   | Plate 1X4      | 3710        |
+| 6   | Plate 1X6      | 3666        |
+| 4   | Plate 1X8      | 3460        |
+| 14  | Plate 1X10     | 4477        |
+| 10  | Plate 2X3      | 3021        |
+| 4   | Plate 2X4      | 3020        |
+| 4   | Palte 2X10     | 3832        |
+| 2   | Plate 2X12     | 2445        |
+| 6   | Plate 2X16     | 4282        |
+| 8   | Plate 6X8      | 3036        |
+| 2   | Brick 2X2      | 3003        |
+| 2   | Brick 2x3      | 3002        |
+| 2   | Brick 2x4      | 3001        |
+| 2   | Brick 2X6      | 44237       |
+| 10  | Flat Tile 1X2  | 3069        |
+| 6   | Flate Tile 2X2 | 3068        |
+| 22  | Flat Tile 2X4  | 87079       |
