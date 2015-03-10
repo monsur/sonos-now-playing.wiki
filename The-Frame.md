@@ -1,7 +1,14 @@
-I was originally going to 3D print a frame for the display. The user [PocketBrain](http://www.thingiverse.com/PocketBrain/about) created a [few](http://www.thingiverse.com/thing:470484) [designs](http://www.thingiverse.com/thing:571515) for a 5" display, and I figured I could do the same for the 10" display. But this started getting a little complicated, especially since the 10" frame has screw tabs that need to be designed around.
+I originally planned on 3D printing a frame to house the display. Thingiverse user [PocketBrain](http://www.thingiverse.com/PocketBrain/about) created a [few](http://www.thingiverse.com/thing:470484) [designs](http://www.thingiverse.com/thing:571515) for a 5" display, and I hoped to do the same for the 10" display. But this started getting a little complicated, especially since the 10" frame has screw tabs that need to be designed around.
 
-Then my wife had the brilliant idea of building a frame out of Legos. This was perfect! Legos offer the flexibility to tinker, and they are much faster to work with. Plus my 4-year-old is obsessed with Legos right now.
+My wife had the brilliant idea of building a frame out of Legos. This was perfect! Legos offer the flexibility to tinker, and they are much faster to work with. Plus my 4-year-old is obsessed with Legos right now.
 
 I started by using his Legos to prototype. That lead to [this spreadsheet](https://docs.google.com/spreadsheets/d/1Gdoh__BwaqQ3w91F7nc05f6-t5iiAdhMINnPgS-Oa1I/edit?usp=sharing), which helped visualize how long the sides are and where the tabs fit.
 
-The rest of the frame came together thanks to two things: 1) Lego offers an amazing [Digital Designer tool](http://ldd.lego.com/en-us/download) that lets you design with Legos right from your computer, and 2) the Lego store has a [Pick a Brick](http://shop.lego.com/en-US/Pick-A-Brick-ByTheme) section that lets you buy individual bricks
+The rest of the frame came together thanks to two things: 1) Lego offers an amazing [Digital Designer tool](http://ldd.lego.com/en-us/download) that lets you design with Legos right from your computer, and 2) the Lego store has a [Pick a Brick](http://shop.lego.com/en-US/Pick-A-Brick-ByTheme) section that lets you buy individual bricks.
+
+Using the spreadsheet from above as a guide, I was able to design the frame in Lego Digital Designer.
+
+![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/SonosFrame-LegoDesigner.png)
+
+The display is 31 studs long and 21 studs high. The base of the frame consists of 2-by-whatever (2x16, 2x10, 2x3) plates. Large 6x8 rectangular pieces give support to the back. Finally, smooth 1x2, 2x2 and 2x4 plates line the edge to give it a finished look. Not all bricks in Digital Designer are available to purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. Here's the final parts list:
+
