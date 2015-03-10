@@ -35,3 +35,5 @@ The display is 31 studs long and 21 studs high. The base of the frame consists o
 | 22  | Flat Tile 2X4  | 87079       |
 
 Thats a total of 122 bricks, all in black (I also ordered a few extra just in case). Not all bricks in Digital Designer are available to purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. 
+
+After placing the order, you wait, and wait and wait. It took about three weeks to receive the pieces. And understandably so: Lego says that each piece is hand picked, and the package shipped from Strykow, Poland. Here are some photos from when the package finally arrived.
