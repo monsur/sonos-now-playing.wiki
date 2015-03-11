@@ -1,6 +1,6 @@
-I originally planned on 3D printing a frame to house the display. Thingiverse user [PocketBrain](http://www.thingiverse.com/PocketBrain/about) created a [few](http://www.thingiverse.com/thing:470484) [designs](http://www.thingiverse.com/thing:571515) for a 5" display, and I hoped to do the same for the 10" display. But this started getting a little complicated, especially since the 10" frame has screw tabs that need to be designed around.
+The frame for the display is made out of Legos. I originally planned on 3D printing a frame to house the display. Thingiverse user [PocketBrain](http://www.thingiverse.com/PocketBrain/about) created a [few](http://www.thingiverse.com/thing:470484) [designs](http://www.thingiverse.com/thing:571515) for a 5" display, and I hoped to do the same for the 10" display. But this started getting a little complicated, especially since the 10" frame has screw tabs that need to be designed around.
 
-My wife had the brilliant idea of building a frame out of Legos. This was perfect! Legos offer the flexibility to tinker, and they are much faster to work with. Plus my 4-year-old is obsessed with Legos right now.
+My wife had the brilliant idea of building a frame out of Legos, which was perfect! Legos offer the flexibility to tinker, and they are much faster to work with. Plus my 4-year-old is obsessed with Legos right now.
 
 I started by using his Legos to prototype. That lead to [this spreadsheet](https://docs.google.com/spreadsheets/d/1Gdoh__BwaqQ3w91F7nc05f6-t5iiAdhMINnPgS-Oa1I/edit?usp=sharing), which helped visualize how long the sides are and where the tabs fit.
 
@@ -34,6 +34,6 @@ The display is 31 studs long and 21 studs high. The base of the frame consists o
 | 6   | Flate Tile 2X2 | 3068        |
 | 22  | Flat Tile 2X4  | 87079       |
 
-Thats a total of 120 bricks, all in black (I ordered a few extra just in case). Not all bricks in Digital Designer are available to purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. 
+Thats a total of 120 bricks, all in black (I ordered a few extra just in case). The total was $34, plus another $7 for shipping. As a comparison, this [Death Star Troopers](http://shop.lego.com/en-US/Death-Star-Troopers-75034) set has 100 pieces and is $13. Also, not all bricks in Digital Designer are available for purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. 
 
 After placing the order, you wait, and wait and wait. It took about three weeks to receive the pieces. And understandably so: Lego says that each piece is hand picked, and the package shipped from Strykow, Poland. Here are some photos from when the package finally arrived.
