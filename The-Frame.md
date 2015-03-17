@@ -10,6 +10,8 @@ Using the spreadsheet from above as a guide, I was able to design the frame in L
 
 ![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/SonosFrame-LegoDesigner.png)
 
+The Digital Designer source file can be downloaded [here](https://github.com/monsur/sonos-now-playing/blob/master/docs/sonosframe.lxf?raw=true).
+
 The display is 31 studs long and 21 studs high. The base of the frame consists of 2-stud wide plates of varying length (2x16, 2x10, 2x3, etc). Larger 6x8 rectangular plates give support to the back. Smooth 1x2, 2x2 and 2x4 flat tiles line the edge to give it a polished look. Finally, there are a few bricks stuck on the back to prop up the frame. Here's the final parts list:
 
 | Qty | Part           | Lego Item # |
