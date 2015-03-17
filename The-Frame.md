@@ -38,4 +38,10 @@ The display is 31 studs long and 21 studs high. The base of the frame consists o
 
 I ordered a total of 120 bricks, all in black (I ordered a few extra just in case). The total cost was $34, plus another $7 for shipping. As a comparison, this [Death Star Troopers](http://shop.lego.com/en-US/Death-Star-Troopers-75034) set has 100 pieces and is $13. Also, not all bricks in Digital Designer are available for purchase from the Lego store, a fact I learned only after designing the first iteration of the frame. 
 
-After placing the order, you wait, and wait and wait. It took about three weeks to receive the pieces, and understandably so: Lego says that each piece is hand picked, and the package shipped from Strykow, Poland. Here are some photos from when the package finally arrived.
+After placing the order, you wait, and wait and wait. It took about three weeks to receive the pieces, and understandably so: Lego says that each piece is hand picked, and the package shipped from Strykow, Poland. 
+
+Here are some photos from when the package finally arrived.
+
+![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building1.jpg)
+![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building3.jpg)
+A bag full of hand picked bricks!
