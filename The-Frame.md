@@ -54,3 +54,6 @@ In progress - The backing portion of the frame without the display.
 
 ![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building7.jpg)
 In progress - The display now sits inside the frame. Note the tabs that lay snug in recesses around the edges.
+
+![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building9.jpg)
+The final frame, standing up!
