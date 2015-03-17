@@ -46,7 +46,7 @@ Here are some photos from when the package finally arrived.
 ![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building3.jpg)
 A bag full of hand picked bricks!
 
-![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building1.jpg)
+![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building5.jpg)
 Bricks organized by type.
 
 ![](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/building6.jpg)
