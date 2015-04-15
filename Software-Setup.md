@@ -38,3 +38,17 @@ Install Chromium
 Update the paths in bin/autostart and bin/run.sh (if necessary).
 
 Copy bin/autostart over /etc/xdg/lxsession/LXDE-pi/autostart
+
+## Screensaver config
+
+The app can be configured to power off the screen after 15 minutes. In order to get this to work, the server needs to be able to call the sleep.sh and wake.sh shell scripts. I took a few liberties to make this work. This probably isn't the best practice security-wise, but it works.
+
+Make the tvservice and chvt tools suid:
+
+    chmod u+s /opt/vc/bin/tvservice
+    chmod u+s /bin/chvt
+
+Grant execute permissions to the two shell scripts:
+
+    chmod 755 ./dest/sleep.sh
+    chmod 755 ./dest/wake.sh
