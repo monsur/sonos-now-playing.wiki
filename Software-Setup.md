@@ -50,5 +50,5 @@ Make the tvservice and chvt tools suid:
 
 Grant execute permissions to the two shell scripts:
 
-    chmod 755 ./dest/sleep.sh
-    chmod 755 ./dest/wake.sh
+    chmod 755 ./bin/sleep.sh
+    chmod 755 ./bin/wake.sh
