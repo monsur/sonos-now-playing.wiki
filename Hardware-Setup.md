@@ -7,6 +7,6 @@ Here are the hardware components in my setup:
 ![Raspberry Pi B](https://www.adafruit.com/images/970x728/998-00.jpg)
 ![Mini Wifi module](https://www.adafruit.com/images/970x728/814-07.jpg)
 ![HDMI 4 Pi 10.1" Display](https://www.adafruit.com/images/970x728/1287-00.jpg)
-![Everything](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/screenshot3.jpg)
+![Everything](https://raw.githubusercontent.com/monsur/sonos-now-playing/master/docs/images/screenshot3.jpg)
 
 Next, continue to the [software setup](https://github.com/monsur/sonos-now-playing/wiki/Software-Setup).
