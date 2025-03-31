@@ -4,7 +4,7 @@ My wife had the brilliant idea of building a frame out of Legos, which was perfe
 
 I started by prototyping with his Legos. That lead to [this spreadsheet](https://docs.google.com/spreadsheets/d/1Gdoh__BwaqQ3w91F7nc05f6-t5iiAdhMINnPgS-Oa1I/edit?usp=sharing), which helped visualize the length of each side and tab positions.
 
-The rest of the frame came together thanks to two things: 1) Lego offers an amazing [Digital Designer tool](http://ldd.lego.com/en-us/download) that lets you design with Legos right from your computer, and 2) the Lego store has a [Pick a Brick](http://shop.lego.com/en-US/Pick-A-Brick-ByTheme) section that sells individual bricks.
+The rest of the frame came together thanks to two things: 1) Lego offers an amazing [Digital Designer tool](http://ldd.lego.com/en-us/download) that lets you design with Legos right from your computer, and 2) the Lego store has a [Pick a Brick](http://shop.lego.com/en-US/Pick-A-Brick-ByTheme) section that sells individual bricks (You can also buy bricks secondhand from [Bricklink](https://www.bricklink.com/), which can be a cheaper and more environmentally friendly option).
 
 Using the spreadsheet from above as a guide, I was able to design the frame in Lego Digital Designer.
 
